@@ -4,7 +4,7 @@ Software engineer at [epilot](https://github.com/epilot-dev), previously Salesfo
 
 I build small, fast products for the web and Apple platforms, and these days I spend most of my time on AI agents, MCP servers and agentic engineering.
 
-[gokul.site](https://gokul.site) · [X](https://x.com/gokul_i) · [LinkedIn](https://linkedin.com/in/gokulkrishh) · [YouTube](https://youtube.com/@gokulkrishh) · [Sponsor](https://github.com/sponsors/gokulkrishh)
+[gokul.site](https://gokul.site) · [X](https://x.com/gokulkrishh) · [LinkedIn](https://linkedin.com/in/gokulkrishh) · [YouTube](https://youtube.com/@gokulkrishh) · [Sponsor](https://github.com/sponsors/gokulkrishh)
 
 ---
 
